@@ -1,0 +1,26 @@
+{
+  "name": "@asadale-dynamics/free-healthcare-ai-resources",
+  "version": "1.0.0",
+  "description": "Curated directory of free AI education resources for healthcare workers — education only, never medical advice. Published by Asdale Dynamics, LLC.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [
+    "ai-education",
+    "healthcare",
+    "nursing",
+    "free-resources",
+    "directory",
+    "asdale-dynamics"
+  ],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT"
+}

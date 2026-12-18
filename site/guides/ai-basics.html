@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Basics for Healthcare Workers &mdash; Free AI Education Resources</title>
+<style>
+  :root { --ink: #1f2937; --muted: #4b5563; --line: #e5e7eb; --bg: #ffffff; --accent: #0f6b4c; --accent-soft: #ecfdf5; --warn: #fef3c7; --warn-border: #f59e0b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.7; }
+  header { background: var(--accent); color: #fff; padding: 1.25rem 1rem; }
+  header h1 { margin: 0 0 0.25rem; font-size: 1.3rem; letter-spacing: -0.01em; }
+  header p { margin: 0; font-size: 0.875rem; color: #dcfce7; }
+  .container { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem; }
+  .disclaimer { background: var(--warn); border: 1px solid var(--warn-border); color: #78350f; padding: 0.75rem 1rem; border-radius: 6px; font-size: 0.875rem; margin-bottom: 1.25rem; }
+  .disclaimer strong { color: #78350f; }
+  h2 { font-size: 1.2rem; margin-top: 1.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul, ol { list-style: disc; padding-left: 1.3rem; margin: 0.5rem 0 1rem; }
+  ol { list-style: decimal; }
+  li { margin-bottom: 0.5rem; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; margin-bottom: 1rem; background: #fff; }
+  .card h3 { margin-top: 0; font-size: 1rem; margin-bottom: 0.5rem; }
+  .card p { margin-bottom: 0.5rem; }
+  a { color: var(--accent); text-decoration: underline; }
+  .nav-links { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+  .nav-links a { background: var(--accent-soft); color: var(--accent); padding: 0.35rem 0.7rem; border-radius: 6px; text-decoration: none; font-size: 0.85rem; border: 1px solid #a7f3d0; }
+  .nav-links a:hover { background: #d1fae5; }
+  footer { margin-top: 2.5rem; padding: 1rem; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--line); }
+  strong { color: #111827; }
+</style>
+</head>
+<body>
+<header>
+<h1>AI Basics for Healthcare Workers</h1>
+<p>A plain-English beginner's guide &middot; by Asdale Dynamics, LLC &middot; Education only &mdash; not medical advice</p>
+</header>
+<div class="container">
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="resources.html">Full Directory</a>
+<a href="safe-ai.html">Using AI Safely</a>
+<a href="prompt-workbook.html">Prompt Workbook</a>
+</div>
+<div class="disclaimer">
+<p><strong>Education only. Not medical advice.</strong> This guide explains what AI is and how to learn about it. It does not teach diagnosis, treatment, or patient care decisions. AI tools can make mistakes, invent facts, and must never be used to diagnose, treat, prescribe, or make decisions about patient care. Never paste real patient names, dates of birth, medical record numbers, or other personally identifiable health information into an AI tool. Follow your employer's policies and applicable privacy laws such as HIPAA. When in doubt, talk to your clinical educator, compliance officer, or a qualified medical professional.</p>
+</div>
+
+<h2>Why I wrote this</h2>
+<p>My name is Dylan Asdale. I'm a registered nurse, the founder of Asdale Dynamics, LLC, and the author of <em>The Massive AI Manual</em>. I spent years at the bedside before I started writing about AI, and I wrote this guide because I remember exactly what it feels like to hear "AI is going to change everything" while working a twelve-hour shift with no time to figure out what any of it actually means.</p>
+<p>If you are a nurse, CNA, medical assistant, or any other frontline healthcare worker, this guide is for you. You do not need a technical background. You do not need to know how to code. You do not need a fancy degree. You just need curiosity and about forty-five minutes to read.</p>
+<p>The goal is simple: by the end, you will understand what AI is, what it can and cannot do, how to start experimenting safely, and where to find free resources to keep learning.</p>
+
+<h2>What is AI, really?</h2>
+<p>AI stands for artificial intelligence. In everyday conversation, people use it to mean everything from robot surgeons to spreadsheet formulas, but in practice it usually refers to computer systems that can do things that normally require human thinking: recognizing patterns, making predictions, understanding language, or generating new content.</p>
+<p>Here is the most important thing to understand up front: AI is not magic, and it is not alive. It does not "know" things the way you know that a patient in pain needs help. It does not have feelings, values, or a conscience. It is software &mdash; very powerful software &mdash; that processes enormous amounts of data and finds statistical patterns.</p>
+<p>Think of AI like a very fast, very well-read assistant who has read millions of pages of text but has never worked a shift, never held a patient's hand, and has no common sense of its own. That assistant can draft an email in seconds, summarize a long article, or suggest a study plan. That same assistant can also state something false with total confidence, forget what you said two messages ago, and give dangerous advice if you ask it the wrong question.</p>
+<p>That last part is why this entire directory exists with one rule printed on every page: education only, never medical advice.</p>
+
+<h2>The types of AI you will hear about</h2>
+<div class="card">
+<h3>Narrow AI</h3>
+<p>Most AI in use today is narrow AI. That means it is built to do one specific task well. An algorithm that flags abnormal EKG readings, a spam filter, and a voice assistant that sets timers are all examples of narrow AI. Each one is good at its one job and usually bad at everything else.</p>
+</div>
+<div class="card">
+<h3>Generative AI</h3>
+<p>Generative AI is the kind making headlines right now. It does not just analyze data &mdash; it creates new content: text, images, audio, code. The chatbots you see online, tools that write drafts, and image generators all fall here. This is the type most healthcare workers will encounter first, because it works through a simple chat interface: you type something, it types something back.</p>
+</div>
+<div class="card">
+<h3>Large language models (LLMs)</h3>
+<p>LLMs are the engines behind most generative AI chat tools. They are trained on vast collections of text &mdash; books, articles, websites, code &mdash; and learn to predict the next word in a sentence. That is literally all they are doing, billions of times per second: predicting the next word based on the words that came before. Because they have read so much, they can write poems, explain diabetes in plain language, or draft a polite email to your nurse manager. But remember: they are predicting words, not reasoning through patient care.</p>
+</div>
+
+<h2>How a chat tool actually works</h2>
+<p>When you open a tool like ChatGPT, Claude, or a local model running on your own computer, you see a text box. You type a message &mdash; that message is called a <strong>prompt</strong> &mdash; and the model generates a reply. Here is what happens under the hood, in plain steps:</p>
+<ol>
+<li><strong>You type a prompt.</strong> Your words are broken into chunks called tokens.</li>
+<li><strong>The model reads your tokens.</strong> It looks at the patterns it learned during training and calculates which words are most likely to come next, given what you wrote.</li>
+<li><strong>It generates a reply one token at a time.</strong> Each new word influences the next, until the reply is complete.</li>
+<li><strong>You read the reply and decide what to do with it.</strong> You can ask follow-up questions, ask for a shorter version, or throw it away and start over.</li>
+</ol>
+<p>The model does not "remember" you between separate conversations unless the tool specifically saves chat history. And it does not know your patients, your unit, or your hospital's policies unless you tell it &mdash; which brings us to privacy, covered later.</p>
+
+<h2>What AI can help with (education and administration only)</h2>
+<p>Here are realistic, safe ways a healthcare worker might experiment with AI for personal learning and non-clinical administrative tasks:</p>
+<ul>
+<li><strong>Drafting routine emails.</strong> Asking the tool to help you write a polite email requesting a schedule change, asking about supply ordering, or following up on a continuing-education registration.</li>
+<li><strong>Creating personal study plans.</strong> Pasting a public topic (for example, "heart failure basics" or "infection control principles") and asking for a beginner-friendly outline or a list of flashcard questions to quiz yourself.</li>
+<li><strong>Summarizing public articles.</strong> Pasting a publicly available article about a health topic and asking for a short plain-English summary so you can decide whether to read the full thing.</li>
+<li><strong>Learning medical terminology.</strong> Asking for plain-English definitions of terms you encounter in charts, with the understanding that you will verify them against a trusted medical dictionary or textbook.</li>
+<li><strong>Preparing for conversations.</strong> Practicing how to explain a concept to a patient in simple language &mdash; as a role-play exercise for yourself, not as patient education material to hand out.</li>
+</ul>
+<p>Notice what all of these have in common: they happen <em>before</em> or <em>outside</em> direct patient care, they use public or de-identified information only, and you always verify anything important against a trusted source.</p>
+
+<h2>What AI cannot do &mdash; and where it fails</h2>
+<div class="card">
+<h3>It does not know truth from fiction</h3>
+<p>LLMs can confidently state things that are completely false. In AI circles this is called hallucination, but you can think of it as confident sounding guesswork. A model might invent a study that does not exist, misstate a medication dose, or describe a symptom incorrectly. Never trust an AI output about health facts without checking a reliable source.</p>
+</div>
+<div class="card">
+<h3>It has no clinical judgment</h3>
+<p>AI does not know your patient. It cannot see the patient's skin color change, hear the hesitation in their voice, or notice that they are short of breath when they stand up. It cannot weigh risks and benefits for a real person in a real room. Only you and your clinical team can do that.</p>
+</div>
+<div class="card">
+<h3>It can be biased</h3>
+<p>Models learn from data created by people, and that data contains human biases. An AI tool might make assumptions based on age, gender, race, weight, or language that lead to unfair or inaccurate output. Always review AI-generated content through your own professional lens.</p>
+</div>
+<div class="card">
+<h3>It forgets</h3>
+<p>Most chat tools have limited memory within a single conversation, and usually no memory across conversations. Do not rely on an AI tool to remember your patient's story or your unit's protocols.</p>
+</div>
+
+<h2>Privacy: the golden rule</h2>
+<p>If you take one thing from this guide, take this: <strong>never paste real patient information into an AI tool.</strong> That means no names, no dates of birth, no medical record numbers, no addresses, no phone numbers, no photos, and no details that could identify a specific person &mdash; even if you think you have removed the name.</p>
+<p>When you type information into many AI tools, that data may be sent to the company's servers, stored, and possibly reviewed by human trainers or used to improve future models. That is a privacy breach waiting to happen, and it can violate HIPAA and your employer's policies.</p>
+<p>If you want to experiment with patient-like scenarios, use completely made-up, fictional details. Better yet, practice with public health information that anyone can find.</p>
+<p>There are also local AI tools &mdash; software that runs on your own computer without sending data to the cloud &mdash; which we cover in the Getting Started section. Even then, treat any health information you enter as sensitive.</p>
+
+<h2>Getting started: free tools you can try today</h2>
+<p>You do not need to pay anything to start learning. Here are beginner-friendly options:</p>
+<ul>
+<li><strong>Web-based chat tools.</strong> Tools like ChatGPT (OpenAI) and Claude (Anthropic) have free tiers you can use in a browser. Create an account with an email address you do not mind sharing, and never paste patient data.</li>
+<li><strong>Local AI (runs on your computer).</strong> <a href="https://ollama.com/">Ollama</a> and <a href="https://lmstudio.ai/">LM Studio</a> are free applications that let you run large language models on your own computer. Nothing leaves your machine unless you choose to share it. These are excellent for private experimentation.</li>
+<li><strong>Free courses.</strong> See our <a href="resources.html">full directory</a> for courses like Harvard's CS50 AI, Google AI Essentials, Microsoft Learn, and Learn Prompting &mdash; all free to audit or read.</li>
+</ul>
+<p>My suggestion: pick one tool, spend twenty minutes asking it non-work questions &mdash; "Explain photosynthesis like I'm ten" or "Write a packing list for a beach trip" &mdash; and get a feel for how it responds before you ever try it for anything work-related.</p>
+
+<h2>Your first prompt: a step-by-step example</h2>
+<p>Let's walk through one together. Imagine you want to learn more about hypertension so you can feel more confident in conversations with your care team. You might open a chat tool and type:</p>
+<p><strong>Prompt:</strong> "Can you explain high blood pressure in plain English? I'm a nursing assistant, not a clinician. Please cover what it is, why it matters, and a few lifestyle factors doctors often mention. Keep it under 300 words."</p>
+<p>The tool will reply with something readable. Here is what to do next:</p>
+<ol>
+<li><strong>Read it critically.</strong> Does it sound right? Does anything seem off or overly certain?</li>
+<li><strong>Verify it.</strong> Check against a trusted source &mdash; a nursing textbook, a medical dictionary, a reputable site like MedlinePlus, or your facility's clinical educator.</li>
+<li><strong>Ask a follow-up.</strong> "Can you turn this into five flashcard questions I can use to quiz myself?"</li>
+<li><strong>Do not use it for patient teaching.</strong> This was for your own learning. Any patient education material should come from your facility's approved patient-education resources.</li>
+</ol>
+
+<h2>Where to go next</h2>
+<p>This guide is just the start. Our <a href="resources.html">full directory</a> lists free courses, articles, tools, and templates curated for healthcare workers. Two other guides in this series go deeper:</p>
+<ul>
+<li><a href="safe-ai.html">Using AI Safely in Healthcare Education: Capabilities, Limits, and Boundaries</a> &mdash; privacy, bias, verification, and where the lines are.</li>
+<li><a href="prompt-workbook.html">Writing Your First AI Prompts: A Practical Workbook for Busy Healthcare Workers</a> &mdash; templates and examples for everyday learning and administrative tasks.</li>
+</ul>
+
+<h2>Common AI terms, explained in plain language</h2>
+<p>AI conversations are full of jargon. Here is a plain-English glossary of the terms you will see most often, with no math and no computer-science degree required.</p>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.9rem;">
+<tr style="border-bottom:1px solid var(--line);"><th style="text-align:left;padding:0.5rem;">Term</th><th style="text-align:left;padding:0.5rem;">Plain-English meaning</th></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Artificial intelligence (AI)</strong></td><td style="padding:0.5rem;">Software that can do things that usually take human thinking &mdash; recognizing patterns, making predictions, understanding language.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Generative AI</strong></td><td style="padding:0.5rem;">AI that creates new content &mdash; text, images, audio &mdash; rather than just analyzing what already exists.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Large language model (LLM)</strong></td><td style="padding:0.5rem;">The engine behind chat tools like ChatGPT or Claude. It predicts the next word in a sentence based on patterns it learned from reading enormous amounts of text.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Prompt</strong></td><td style="padding:0.5rem;">The message you type into an AI tool. It is your side of the conversation.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Hallucination</strong></td><td style="padding:0.5rem;">When an AI states something false with total confidence. It is not lying; it is just guessing the next word and getting it wrong.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Training data</strong></td><td style="padding:0.5rem;">The huge collection of text, images, and code that an AI learned from. The quality and biases of this data shape what the AI produces.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Token</strong></td><td style="padding:0.5rem;">A chunk of text &mdash; a word, part of a word, or punctuation &mdash; that the AI reads and writes. You do not need to count these, but they are why very long conversations can eventually get cut off.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Local AI</strong></td><td style="padding:0.5rem;">AI software that runs on your own computer instead of on a company's servers. Nothing leaves your machine unless you choose to share it.</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;"><strong>Narrow AI</strong></td><td style="padding:0.5rem;">AI built to do one specific task well. A spam filter is narrow AI; so is an algorithm that flags abnormal heart rhythms.</td></tr>
+</table>
+
+<h2>AI on the unit: real scenarios</h2>
+<p>Here are three realistic situations to help you see where AI fits and where it does not.</p>
+<div class="card">
+<h3>Scenario 1: You want to understand a medication you saw on the MAR</h3>
+<p><strong>Appropriate:</strong> You ask an AI tool to explain, in plain English, what a commonly prescribed medication is generally used for and what side effects patients often report. You then check the result against a drug reference or your pharmacist before you say anything to a patient.</p>
+<p><strong>Not appropriate:</strong> You ask the AI whether a specific patient should receive that medication based on their chart, and you act on the answer. That is a clinical decision, and AI cannot make it.</p>
+</div>
+<div class="card">
+<h3>Scenario 2: You are studying for a certification</h3>
+<p><strong>Appropriate:</strong> You ask the AI to create five practice questions on wound-care staging, then quiz yourself and check answers against your wound-care reference.</p>
+<p><strong>Not appropriate:</strong> You ask the AI to stage a real patient's wound and document it in the record. That is clinical work.</p>
+</div>
+<div class="card">
+<h3>Scenario 3: You need to send a scheduling email</h3>
+<p><strong>Appropriate:</strong> You ask the AI to draft a polite email to your nurse manager asking about next month's rotation. You review it, remove any details that are not necessary, and send it. No patient information is involved.</p>
+<p><strong>Not appropriate:</strong> You paste a patient's name and room number into the email draft so the AI can "write a handoff note." That is a privacy breach.</p>
+</div>
+
+<h2>Your first 30 minutes with an AI tool</h2>
+<p>If you have never used a chat-based AI tool, here is a low-pressure way to start. Pick a free tool (see our <a href="resources.html">full directory</a>) and spend half an hour on it.</p>
+<ol>
+<li><strong>Create an account with a personal email.</strong> Do not use your work email or work password. Use an email address you do not mind sharing with the AI company.</li>
+<li><strong>Ask something completely non-work-related first.</strong> Try "Explain how a refrigerator works, like I am ten" or "Write a packing list for a weekend camping trip." See how the tool responds.</li>
+<li><strong>Ask a follow-up.</strong> "Make it shorter," "Give me three bullet points," or "What did I leave out?" Get used to treating it as a conversation.</li>
+<li><strong>Try one learning prompt.</strong> Use the plain-English template from our <a href="prompt-workbook.html">prompt workbook</a> with a public health topic you are curious about.</li>
+<li><strong>Verify one fact.</strong> Pick one health fact the AI gave you and look it up in a trusted source &mdash; a textbook, MedlinePlus, or your facility's clinical educator.</li>
+<li><strong>Close it and walk away.</strong> You do not need to become an expert in one sitting. Twenty to thirty minutes is enough for a first introduction.</li>
+</ol>
+<p>Notice what you did not do: you did not log in with work credentials, you did not mention a patient, and you did not make a care decision based on what the AI said. That is exactly how you should keep it.</p>
+
+<h2>Quick-start checklist</h2>
+<ul>
+<li>[ ] I understand AI is software, not a clinician, and it cannot replace my judgment.</li>
+<li>[ ] I will never paste real patient information into an AI tool.</li>
+<li>[ ] I will verify any health fact I learn from AI against a trusted source.</li>
+<li>[ ] I have bookmarked the <a href="resources.html">free resource directory</a>.</li>
+<li>[ ] I have picked one free tool to try with a non-work question this week.</li>
+</ul>
+
+<p>AI is a tool, like a stethoscope or a medication calculator &mdash; powerful when you know how to use it, dangerous when you pretend it knows more than it does. Take your time, stay skeptical, and keep putting your patients first.</p>
+
+<hr style="border:none;border-top:1px solid var(--line);margin:1.5rem 0;">
+<p><strong>About Asdale Dynamics, LLC.</strong> Asdale Dynamics, LLC (Indiana, formed October 2026) creates beginner-friendly AI education, books, and guides. Dylan Asdale is a registered nurse turned AI author. His book <em>The Massive AI Manual</em> and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.</p>
+<p><strong>License:</strong> This guide is &copy; 2026 Asdale Dynamics, LLC and is released under the MIT License. See LICENSE in the project repository.</p>
+<p><strong>Reminder:</strong> Education only. Not medical advice. Never a substitute for clinical judgment, your facility's protocols, or a qualified medical professional.</p>
+
+</div>
+<footer>
+<p><strong>Disclaimer:</strong> This guide is for education only and is not medical advice. AI tools can make mistakes and must never be used to diagnose, treat, prescribe, or make patient-care decisions. Never paste real patient names, dates of birth, medical record numbers, or other personally identifiable health information into an AI tool. Follow your employer's policies and applicable privacy laws such as HIPAA.</p>
+<p>Curated and published by <strong>Asdale Dynamics, LLC</strong>. Learn more at dylanasdale.github.io.</p>
+<p>&copy; 2026 Asdale Dynamics, LLC &middot; MIT License</p>
+</footer>
+</body>
+</html>

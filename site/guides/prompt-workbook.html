@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing Your First AI Prompts &mdash; Free AI Education Resources</title>
+<style>
+  :root { --ink: #1f2937; --muted: #4b5563; --line: #e5e7eb; --bg: #ffffff; --accent: #0f6b4c; --accent-soft: #ecfdf5; --warn: #fef3c7; --warn-border: #f59e0b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.7; }
+  header { background: var(--accent); color: #fff; padding: 1.25rem 1rem; }
+  header h1 { margin: 0 0 0.25rem; font-size: 1.3rem; letter-spacing: -0.01em; }
+  header p { margin: 0; font-size: 0.875rem; color: #dcfce7; }
+  .container { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem; }
+  .disclaimer { background: var(--warn); border: 1px solid var(--warn-border); color: #78350f; padding: 0.75rem 1rem; border-radius: 6px; font-size: 0.875rem; margin-bottom: 1.25rem; }
+  .disclaimer strong { color: #78350f; }
+  h2 { font-size: 1.2rem; margin-top: 1.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.35rem; }
+  p { margin: 0 0 0.9rem; }
+  ul, ol { list-style: disc; padding-left: 1.3rem; margin: 0.5rem 0 1rem; }
+  ol { list-style: decimal; }
+  li { margin-bottom: 0.5rem; }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.1rem; margin-bottom: 1rem; background: #fff; }
+  .card h3 { margin-top: 0; font-size: 1rem; margin-bottom: 0.5rem; }
+  .card p { margin-bottom: 0.5rem; }
+  a { color: var(--accent); text-decoration: underline; }
+  .nav-links { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+  .nav-links a { background: var(--accent-soft); color: var(--accent); padding: 0.35rem 0.7rem; border-radius: 6px; text-decoration: none; font-size: 0.85rem; border: 1px solid #a7f3d0; }
+  .nav-links a:hover { background: #d1fae5; }
+  footer { margin-top: 2.5rem; padding: 1rem; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--line); }
+  strong { color: #111827; }
+  pre { background: #f3f4f6; border: 1px solid var(--line); border-radius: 6px; padding: 0.75rem; font-size: 0.85rem; overflow-x: auto; margin: 0.5rem 0 1rem; font-family: ui-monospace, SF Mono, Menlo, monospace; }
+  .template { background: #f0fdf4; border: 1px solid #a7f3d0; border-radius: 6px; padding: 1rem; margin-bottom: 1rem; }
+  .template h4 { margin: 0 0 0.5rem; font-size: 0.95rem; color: #065f46; }
+  .template p { margin: 0 0 0.5rem; font-size: 0.9rem; }
+  .tags { margin-top: 0.5rem; font-size: 0.75rem; color: var(--muted); }
+  .tag { display: inline-block; background: #dcfce7; color: #166534; border-radius: 4px; padding: 0.1rem 0.45rem; margin-right: 0.3rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Writing Your First AI Prompts</h1>
+<p>A practical prompt workbook for busy healthcare workers &middot; by Asdale Dynamics, LLC &middot; Education only &mdash; not medical advice</p>
+</header>
+<div class="container">
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="resources.html">Full Directory</a>
+<a href="ai-basics.html">AI Basics</a>
+<a href="safe-ai.html">Using AI Safely</a>
+</div>
+<div class="disclaimer">
+<p><strong>Education only. Not medical advice.</strong> This workbook teaches you how to write prompts for AI tools. It does not teach diagnosis, treatment, or patient care. Never paste real patient names, dates of birth, medical record numbers, or other personally identifiable health information into an AI tool. All examples use fictional or public information only. Follow your employer's policies and applicable privacy laws such as HIPAA. When in doubt, talk to your clinical educator, compliance officer, or a qualified medical professional.</p>
+</div>
+
+<h2>What is a prompt?</h2>
+<p>A <strong>prompt</strong> is simply the message you send to an AI tool. It is your side of the conversation. The quality of your prompt shapes the quality of the AI's reply, but you do not need to be a "prompt engineer" to get useful results. You just need to be clear, specific, and willing to revise.</p>
+<p>Think of prompting like giving instructions to a new, very capable but completely inexperienced assistant. That assistant has read millions of pages but has never worked a shift. If you say "summarize this," you will get something generic. If you say "summarize this article in three bullet points for a nursing assistant who has never heard of the topic," you will get something much more useful.</p>
+<p>The good news: prompting is a conversation, not a formula. If the first reply is not what you wanted, you can ask again, add detail, or change direction. You do not get it perfect on the first try &mdash; nobody does.</p>
+
+<h2>The four parts of a good prompt</h2>
+<p>Most useful prompts include these elements. You do not need all of them every time, but they are a helpful checklist:</p>
+<ol>
+<li><strong>Role.</strong> Tell the AI who to be. ("Act as a study tutor for healthcare workers.")</li>
+<li><strong>Context.</strong> Give background. ("I'm a nursing assistant learning about heart failure.")</li>
+<li><strong>Task.</strong> Say exactly what you want. ("Create five flashcard questions about symptoms of heart failure.")</li>
+<li><strong>Format.</strong> Say how you want it back. ("Use bold for the answer. Keep each question under one sentence.")</li>
+</ol>
+<p>Example: <em>"Act as a study tutor for healthcare workers. I'm a nursing assistant learning about heart failure. Create five flashcard questions about symptoms of heart failure. Use bold for the answer. Keep each question under one sentence."</em></p>
+<p>Compare that to <em>"Tell me about heart failure."</em> The first prompt gives the AI a role, context, a specific task, and a format. The second leaves everything up to chance.</p>
+
+<h2>Prompt templates you can copy and adapt</h2>
+<p>Every template below uses only fictional or public information. Where a template asks for a topic, substitute something public &mdash; a condition you are studying, a public-health article you found, or a general communication skill. Never insert real patient data.</p>
+
+<div class="template">
+<h4>1. Plain-English explanation</h4>
+<p><strong>Best for:</strong> Learning a new health concept you encountered at work.</p>
+<pre>Act as a patient-education tutor. Explain [TOPIC] in plain English, as if I were a patient with no medical background. Cover what it is, why it matters, and two or three things a patient might notice. Keep it under 200 words. End with one question I could ask my clinician to learn more.</pre>
+<div class="tags"><span class="tag">learning</span><span class="tag">plain english</span></div>
+</div>
+
+<div class="template">
+<h4>2. Self-quiz flashcards</h4>
+<p><strong>Best for:</strong> Studying for a certification or refreshing your knowledge.</p>
+<pre>Act as a study coach for healthcare workers. Create [NUMBER] flashcard-style questions about [TOPIC]. For each question, provide the question first, then the answer on the next line in bold. Keep questions to one sentence each. Use only well-established, widely accepted information.</pre>
+<div class="tags"><span class="tag">study</span><span class="tag">quiz</span></div>
+</div>
+
+<div class="template">
+<h4>3. Summarize a public article</h4>
+<p><strong>Best for:</strong> Deciding whether a long article is worth reading in full.</p>
+<pre>Summarize the following public-health article in three short bullet points. Use plain language. Do not add medical advice or claims beyond what the article states. Article: [PASTE PUBLIC ARTICLE TEXT HERE]</pre>
+<div class="tags"><span class="tag">reading</span><span class="tag">summary</span></div>
+</div>
+
+<div class="template">
+<h4>4. Draft a routine workplace email</h4>
+<p><strong>Best for:</strong> Schedule requests, supply questions, meeting coordination.</p>
+<pre>Draft a short, polite email to [RECIPIENT ROLE, e.g., nurse manager] about [PURPOSE, e.g., requesting a schedule change for next month]. Keep it professional and under 120 words. Do not include any patient names or identifying information.</pre>
+<div class="tags"><span class="tag">administrative</span><span class="tag">email</span></div>
+</div>
+
+<div class="template">
+<h4>5. Practice explaining to a patient</h4>
+<p><strong>Best for:</strong> Rehearsing how to explain a concept in simple language.</p>
+<pre>Role-play with me. I am a nurse explaining [CONCEPT] to a patient. You play the patient. Ask me two follow-up questions a real patient might ask, one at a time. After I answer each, give one suggestion for clearer wording. Then give me a short plain-English script I could adapt. This is for my own practice only &mdash; not patient handout material.</pre>
+<div class="tags"><span class="tag">communication</span><span class="tag">practice</span></div>
+</div>
+
+<div class="template">
+<h4>6. Build a personal study plan</h4>
+<p><strong>Best for:</strong> Continuing education or learning a new unit's protocols.</p>
+<pre>Act as a study planner. I want to learn about [TOPIC] over [NUMBER] weeks, studying about [NUMBER] hours per week. I am a [ROLE, e.g., nursing assistant] with no prior background in this. Create a week-by-week plan with one learning goal, one activity, and one self-check question per week. Use only free, publicly available resources.</pre>
+<div class="tags"><span class="tag">planning</span><span class="tag">continuing education</span></div>
+</div>
+
+<div class="template">
+<h4>7. Define medical terminology</h4>
+<p><strong>Best for:</strong> Understanding terms you see in charts or hear on rounds.</p>
+<pre>I am a [ROLE]. Define the term [TERM] in plain English. Give me one example of when I might encounter it, and one question I could ask to learn more. Verify against a medical dictionary before using in practice.</pre>
+<div class="tags"><span class="tag">terminology</span><span class="tag">definitions</span></div>
+</div>
+
+<div class="template">
+<h4>8. Prepare for a patient conversation (practice only)</h4>
+<p><strong>Best for:</strong> Rehearsing how to explain a diagnosis or procedure in simple words.</p>
+<pre>Act as a communication coach. I am a [ROLE] preparing to explain [CONDITION OR PROCEDURE] to a patient. Give me a short, plain-English script I could use &mdash; under 100 words, no medical jargon unless I explain it. Then suggest two questions the patient might ask and one simple way to answer each. This is for my own practice only, not patient handout material.</pre>
+<div class="tags"><span class="tag">communication</span><span class="tag">practice</span></div>
+</div>
+
+<div class="template">
+<h4>9. Build a personal continuing-education list</h4>
+<p><strong>Best for:</strong> Finding reputable, free learning sources on a health topic.</p>
+<pre>Act as a research assistant. I am a [ROLE] wanting to learn more about [TOPIC]. List five free, publicly available, reputable sources I could use &mdash; such as government health agencies, professional organizations, or university pages. For each, give the name, a one-sentence description, and why it is trustworthy. Do not include medical advice.</pre>
+<div class="tags"><span class="tag">continuing education</span><span class="tag">research</span></div>
+</div>
+
+<h2>Worked examples</h2>
+<div class="card">
+<h3>Example A: Learning about hypertension</h3>
+<p><strong>Prompt:</strong> "Act as a patient-education tutor. Explain high blood pressure in plain English, as if I were talking to a patient with no medical background. Cover what it is, why it matters, and three lifestyle factors doctors often mention. Keep it under 200 words."</p>
+<p><strong>Why it works:</strong> It gives the AI a role (tutor), context (patient with no background), a specific task (what, why, lifestyle factors), and a length limit. You could then verify the result against MedlinePlus or a nursing textbook.</p>
+</div>
+<div class="card">
+<h3>Example B: Drafting a schedule email</h3>
+<p><strong>Prompt:</strong> "Draft a short, polite email to a nurse manager requesting two specific days off next month for a family event. Keep it professional and under 100 words. Do not include any patient names or identifying information."</p>
+<p><strong>Why it works:</strong> It is administrative (not clinical), specific (two days, family event), has a length limit, and includes a privacy guardrail.</p>
+</div>
+<div class="card">
+<h3>Example C: Self-quiz on infection control</h3>
+<p><strong>Prompt:</strong> "Act as a study coach for healthcare workers. Create six flashcard-style questions about standard precautions for infection control. For each question, provide the question first, then the answer on the next line in bold. Keep questions to one sentence each."</p>
+<p><strong>Why it works:</strong> It specifies the topic, the number, the format, and a length constraint. You can quiz yourself and check answers against your facility's infection-control policy.</p>
+</div>
+
+<h2>How to improve a weak reply</h2>
+<p>If the AI's first reply is not what you wanted, do not give up. Try one of these follow-ups:</p>
+<ul>
+<li>"Make it shorter." / "Make it more detailed."</li>
+<li>"Use simpler language." / "Use bullet points."</li>
+<li>"Focus more on [specific part]."</li>
+<li>"Give me an example."</li>
+<li>"Try again, but assume I know nothing about this topic."</li>
+<li>"Check your answer against common guidelines and fix anything that sounds too certain."</li>
+</ul>
+<p>Each follow-up is a new prompt. Treat it like a conversation with that new assistant.</p>
+
+<h2>Privacy guardrails for every prompt</h2>
+<p>Before you hit send, ask yourself:</p>
+<ul>
+<li>Did I include any patient names, initials, dates of birth, or medical record numbers?</li>
+<li>Did I include details that could identify a patient when combined (room number, diagnosis, date, unit)?</li>
+<li>Did I use only fictional details or public information?</li>
+<li>Have I read my employer's AI policy?</li>
+</ul>
+<p>If the answer to any of the first three is "yes" or "maybe," do not send the prompt. Rewrite it with fictional details. When in doubt, assume anything you type could be seen by others &mdash; so treat every prompt as if it were public.</p>
+
+<h2>What not to prompt for</h2>
+<p>Do not use these templates &mdash; or any AI prompt &mdash; for:</p>
+<ul>
+<li>Diagnosing or triaging a real patient.</li>
+<li>Recommending a medication, dose, or treatment.</li>
+<li>Deciding whether to escalate a patient's care.</li>
+<li>Writing real patient-education handouts or discharge instructions.</li>
+<li>Documenting in a real medical record.</li>
+<li>Replacing your facility's policies or a provider's orders.</li>
+</ul>
+<p>If it involves a real patient or a real care decision, it is clinical work. Keep AI out of it.</p>
+
+<h2>Prompting patterns: variations on the four-part structure</h2>
+<p>Once you are comfortable with role, context, task, and format, you can mix and match. Not every prompt needs all four parts, and some tasks benefit from extra elements.</p>
+<div class="card">
+<h3>Add constraints</h3>
+<p>Constraints tell the AI what <em>not</em> to do. This is one of the most powerful prompting techniques. Examples:</p>
+<ul>
+<li>"Do not mention any specific medication names."</li>
+<li>"Keep each bullet under fifteen words."</li>
+<li>"Do not give medical advice or diagnosis."</li>
+<li>"Use only information from the text I provide."</li>
+</ul>
+<p>Constraints are especially important in healthcare, where you want to keep the AI in its lane and protect patient privacy.</p>
+</div>
+<div class="card">
+<h3>Ask the AI to role-play a skeptical reviewer</h3>
+<p>After you get an answer, you can say: "Now pretend you are a cautious clinical educator. Review my draft above and flag anything that sounds too certain, outdated, or unsafe." This turns the AI into a second pair of eyes &mdash; though you should still verify against a trusted source yourself.</p>
+</div>
+<div class="card">
+<h3>Chain prompts together</h3>
+<p>Complex tasks work better as a sequence of short prompts rather than one giant prompt. For example:</p>
+<ol>
+<li>"Explain [topic] in plain English."</li>
+<li>"Turn that explanation into five flashcard questions."</li>
+<li>"For each question, write a one-sentence answer in bold."</li>
+<li>"Check that none of the answers give medical advice."</li>
+</ol>
+<p>Breaking it up gives you more control and makes it easier to catch mistakes at each step.</p>
+</div>
+
+<h2>Before and after: refining a weak prompt</h2>
+<p>Here is a real example of improving a prompt across three rounds.</p>
+<div class="template">
+<h4>Round 1: too vague</h4>
+<p><strong>Prompt:</strong> "Tell me about diabetes."</p>
+<p><strong>Problem:</strong> No role, context, task, or format. The AI might give you a medical-school lecture, a patient handout, or anything in between.</p>
+</div>
+<div class="template">
+<h4>Round 2: better</h4>
+<p><strong>Prompt:</strong> "Explain type 2 diabetes in plain English for someone with no medical background. Cover what it is and two common symptoms. Keep it under 150 words."</p>
+<p><strong>Improvement:</strong> Adds context (no medical background), task (what it is, two symptoms), and format (under 150 words). Still missing a role.</p>
+</div>
+<div class="template">
+<h4>Round 3: strong</h4>
+<p><strong>Prompt:</strong> "Act as a patient-education tutor. Explain type 2 diabetes in plain English for someone with no medical background. Cover what it is, why it matters, and two common symptoms. Keep it under 150 words. End with one question a person could ask their clinician. Do not give diagnosis or treatment advice."</p>
+<p><strong>Improvement:</strong> Adds a role, more task detail, a closing action, and a safety constraint. This is a prompt you can trust to produce useful, bounded output.</p>
+</div>
+
+<h2>Saving and reusing prompts</h2>
+<p>Once you find a prompt that works well for you, save it somewhere you can find it again &mdash; a notes app, a document, or even a printed card in your locker. You do not need to reinvent prompts every time. A small personal library of templates saves time and keeps your outputs consistent.</p>
+<p>When you reuse a template, always swap in fresh, appropriate details. Never reuse a prompt that contained real patient information, even if you think you removed the name.</p>
+
+<h2>Combining prompts into workflows</h2>
+<p>You can string prompts together to handle a small project. For example, preparing for a new unit rotation:</p>
+<ol>
+<li><strong>Learn the topic.</strong> "Explain [unit specialty, e.g., telemetry] in plain English for a nurse new to the unit."</li>
+<li><strong>Make flashcards.</strong> "Create eight flashcard questions about common rhythms on a telemetry unit."</li>
+<li><strong>Prepare questions.</strong> "List five good questions I could ask my preceptor on my first day."</li>
+<li><strong>Draft an intro email.</strong> "Draft a short, professional email introducing myself to the charge nurse before my first shift."</li>
+</ol>
+<p>Each prompt is separate, specific, and free of patient data. Together they support your learning without crossing into clinical work.</p>
+
+<h2>Troubleshooting common prompt problems</h2>
+<p>Even experienced prompters get replies that miss the mark. Here are common issues and how to fix them.</p>
+<table style="width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.9rem;">
+<tr style="border-bottom:1px solid var(--line);"><th style="text-align:left;padding:0.5rem;">Problem</th><th style="text-align:left;padding:0.5rem;">Likely cause</th><th style="text-align:left;padding:0.5rem;">Fix</th></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;">Answer is too long</td><td style="padding:0.5rem;">No length limit set</td><td style="padding:0.5rem;">Add "Keep it under X words" or "in three bullet points"</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;">Answer is too technical</td><td style="padding:0.5rem;">No audience specified</td><td style="padding:0.5rem;">Add "for someone with no medical background" or "in plain English"</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;">Answer sounds too certain</td><td style="padding:0.5rem;">AI defaulting to confident tone</td><td style="padding:0.5rem;">Add "Note any uncertainty" or "Say if something is debated"</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;">Missing key information</td><td style="padding:0.5rem;">Task not specific enough</td><td style="padding:0.5rem;">Add more detail about what to cover</td></tr>
+<tr style="border-bottom:1px solid var(--line);"><td style="padding:0.5rem;">Includes patient-like details</td><td style="padding:0.5rem;">You included identifying info</td><td style="padding:0.5rem;">Remove it. Never send patient data. Start over with fictional details.</td></tr>
+</table>
+
+<h2>Your first week: a practice plan</h2>
+<ol>
+<li><strong>Day 1:</strong> Pick one template above. Use it with a non-work topic (for example, "explain photosynthesis like I'm ten"). Get comfortable with the conversation.</li>
+<li><strong>Day 2:</strong> Try the plain-English explanation template with a public health topic you are curious about. Verify the result against a trusted source.</li>
+<li><strong>Day 3:</strong> Try the self-quiz template with a topic you already know. See whether the questions are accurate.</li>
+<li><strong>Day 4:</strong> Try the email template for a routine, non-clinical message. Edit it heavily before sending.</li>
+<li><strong>Day 5:</strong> Try the role-play template to practice explaining a concept. Do not use the output with a real patient.</li>
+</ol>
+<p>By the end of the week, you will know what AI does well, where it stumbles, and how to write prompts that save you time without crossing into clinical territory. Keep this workbook open as you practice, and return to the templates whenever you need a starting point for a new task or a quick refresher, and keep learning every day and growing.</p>
+
+<hr style="border:none;border-top:1px solid var(--line);margin:1.5rem 0;">
+<p><strong>About Asdale Dynamics, LLC.</strong> Asdale Dynamics, LLC (Indiana, formed October 2026) creates beginner-friendly AI education, books, and guides. Dylan Asdale is a registered nurse turned AI author. His book <em>The Massive AI Manual</em> and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.</p>
+<p><strong>License:</strong> This workbook is &copy; 2026 Asdale Dynamics, LLC and is released under the MIT License. See LICENSE in the project repository.</p>
+<p><strong>Reminder:</strong> Education only. Not medical advice. Never a substitute for clinical judgment, your facility's protocols, or a qualified medical professional.</p>
+
+</div>
+<footer>
+<p><strong>Disclaimer:</strong> This workbook is for education only and is not medical advice. AI tools can make mistakes and must never be used to diagnose, treat, prescribe, or make patient-care decisions. Never paste real patient names, dates of birth, medical record numbers, or other personally identifiable health information into an AI tool. Follow your employer's policies and applicable privacy laws such as HIPAA.</p>
+<p>Curated and published by <strong>Asdale Dynamics, LLC</strong>. Learn more at dylanasdale.github.io.</p>
+<p>&copy; 2026 Asdale Dynamics, LLC &middot; MIT License</p>
+</footer>
+</body>
+</html>
